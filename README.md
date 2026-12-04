@@ -6,7 +6,7 @@
 ## Aim
 To solve a Cryptarithmetic Problem, a Constraint Satisfaction Problem (CSP), using Python.
 
-## Procedure
+## ProcedureA
 
 ### Input and Output
 
